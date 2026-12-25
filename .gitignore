@@ -1,0 +1,16 @@
+# Environment / secrets
+.env
+
+# Backend runtime data
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/index.php
+backend/data/*
+!backend/data/.gitkeep
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
